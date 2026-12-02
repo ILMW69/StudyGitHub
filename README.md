@@ -11,5 +11,5 @@ see project teeb mitte midagi
 2. Sisesta vajalik info või vali sobiv tegevus.
 3. Vaata tulemust ja salvesta muudatus.
 
-
-
+## Piirangud
+see ei tee mitte midagi!
